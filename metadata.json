@@ -1,0 +1,6 @@
+{
+  "name": "EchoSync: AI Call Intelligence",
+  "description": "Professional audio/video transcription and semantic analysis tool. Processes calls up to 30 minutes with AI-powered summaries and interactive Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
